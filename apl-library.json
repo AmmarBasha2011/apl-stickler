@@ -1,0 +1,20 @@
+{
+  "name": "stickler",
+  "package": "stickler-eval",
+  "version": "1.0.0",
+  "title": "مكتبة stickler للغة APL",
+  "description": "مكتبة stickler للغة APL. كلمات عربية للغة APL تلف حزمة stickler.",
+  "entry": "stickler_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "stickler-eval"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "stickler"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-stickler"
+}
